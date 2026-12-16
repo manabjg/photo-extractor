@@ -1,0 +1,8 @@
+# Never commit customer documents or outputs to this public repository
+*.pdf
+*.PDF
+*.jpg
+*.jpeg
+*.png
+*.csv
+*.zip
